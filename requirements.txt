@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+motor
+pymongo
+pydantic[email]
+python-dotenv
+PyJWT
+bcrypt
+razorpay

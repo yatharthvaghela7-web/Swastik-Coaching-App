@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Swastik Education",
+    "slug": "swastik-education",
+    "scheme": "swastik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.swastik.education"
+    },
+    "ios": {
+      "bundleIdentifier": "com.swastik.education"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "icon": "./assets/icon.png"
+  }
+}
