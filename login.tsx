@@ -5,10 +5,10 @@ import {theme} from "@/src/theme";
 import {useAuth} from "@/src/auth";
 
 const roles=[
- {key:"student",label:"Student",email:"arjun@swastik.edu",password:"student123"},
- {key:"parent",label:"Parent",email:"parent@swastik.edu",password:"parent123"},
- {key:"teacher",label:"Teacher",email:"priya@swastik.edu",password:"teacher123"},
- {key:"admin",label:"Admin",email:"admin@swastik.edu",password:"admin123"}
+ {key:"student",label:"Student",email:"arjun@swastik.edu",password:""},
+ {key:"parent",label:"Parent",email:"parent@swastik.edu",password:""},
+ {key:"teacher",label:"Teacher",email:"priya@swastik.edu",password:""},
+ {key:"admin",label:"Admin",email:"admin@swastik.edu",password:""}
 ];
 export default function Login(){
  const r=useRouter();const {login}=useAuth();const {width}=useWindowDimensions();const [role,setRole]=useState("student");
